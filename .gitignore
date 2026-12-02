@@ -1,0 +1,19 @@
+# Secrets and personal config (never commit)
+*.env
+.azure-lab.env
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Local parameter files that may hold personal values
+*.parameters.local.json
+
+# Terraform / state (for later weeks)
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Noise
+*.log
+.DS_Store
